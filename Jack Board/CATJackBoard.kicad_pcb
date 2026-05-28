@@ -84,7 +84,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "../Gerbers/JackBoard/")
+			(outputdirectory "../Gerbers/")
 		)
 	)
 	(net 0 "")
